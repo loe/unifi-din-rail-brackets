@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+# Slicer projects embed the Bambu account ID
+*.3mf
